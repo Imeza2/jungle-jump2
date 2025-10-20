@@ -1,0 +1,31 @@
+[gd_scene load_steps=2 format=3 uid="uid://dhamkib4awfog"]
+
+[ext_resource type="PackedScene" uid="uid://dcstskd3ywyni" path="res://levels/level_base.tscn" id="1_ty3hu"]
+
+[node name="Level01" instance=ExtResource("1_ty3hu")]
+
+[node name="HUD" parent="CanvasLayer" index="0"]
+offset_left = -36.0
+offset_top = -2.0
+offset_right = 111.0
+offset_bottom = 95.0
+scale = Vector2(0.892693, 0.502381)
+
+[node name="Sprite2D" parent="ParallaxBackground/ParallaxLayer" index="0"]
+position = Vector2(-231, -1)
+scale = Vector2(2.8776, 1.5)
+
+[node name="Sprite2D" parent="ParallaxBackground/ParallaxLayer2" index="0"]
+position = Vector2(444, 295)
+
+[node name="Items" parent="." index="2"]
+layer_0/tile_data = PackedInt32Array(262149, 0, 0, 393217, 1, 0)
+
+[node name="Danger" parent="." index="3"]
+layer_0/tile_data = PackedInt32Array(393228, 589824, 10)
+
+[node name="World" parent="." index="4"]
+layer_0/tile_data = PackedInt32Array(524274, 65536, 1, 524275, 65536, 1, 524276, 65536, 1, 524277, 65536, 1, 524278, 65536, 1, 524279, 65536, 1, 524280, 65536, 1, 524281, 65536, 1, 524282, 65536, 1, 524283, 65536, 1, 524284, 65536, 1, 524285, 65536, 1, 524286, 65536, 1, 524287, 65536, 1, 458752, 65536, 1, 458753, 65536, 1, 458754, 65536, 1, 458755, 65536, 1, 458756, 65536, 1, 458757, 65536, 1, 458758, 65536, 1, 458759, 65536, 1, 458760, 65536, 1, 458761, 65536, 1, 458762, 65536, 1, 458763, 65536, 1, 458764, 65536, 1, 458765, 65536, 1, 458766, 65536, 1, 458767, 65536, 1, 458768, 65536, 1, 458769, 65536, 1, 458770, 65536, 1, 458771, 65536, 1, 458772, 65536, 1, 458773, 65536, 1, 458774, 65536, 1, 458775, 65536, 1, 458776, 65536, 1, 458777, 65536, 1, 458742, 851968, 1, 393221, 851968, 1, 458744, 1048576, 1, 393224, 1048576, 1)
+
+[node name="SpawnPoint" parent="." index="6"]
+position = Vector2(-216, 61)
